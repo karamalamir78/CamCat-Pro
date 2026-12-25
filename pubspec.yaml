@@ -1,0 +1,50 @@
+name: camcat_pro
+description: "CamCat Pro — Snapchat-style camera with GPU filters, face lenses, templates, stickers, video/audio editing."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Camera engine (CameraX on Android / AVFoundation on iOS)
+  camera: ^0.11.0+2
+
+  # Face tracking engine (ML Kit native)
+  google_mlkit_face_detection: ^1.0.3
+
+  # Video / audio processing engine (FFmpeg 9.x, maintained fork)
+  ffmpeg_kit_flutter_new: ^6.0.2
+
+  # Audio capture & playback
+  record: ^5.2.1
+  just_audio: ^0.9.40
+
+  # Media I/O
+  gal: ^2.3.0
+  image_picker: ^1.1.2
+  video_player: ^2.9.2
+  path_provider: ^2.1.4
+  permission_handler: ^11.3.1
+  shared_preferences: ^2.3.2
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  shaders:
+    - shaders/lut.frag
+    - shaders/effects.frag
+  assets:
+    - assets/luts/
+    - assets/templates/
